@@ -1,0 +1,8 @@
+1. Vad är skillnaden mellan props och useContext?
+Props använder prop drilling, det innebär att när vi ska skicka data så går den från parent till children. Ska ett barnbarn ha datan så måste den passera alla komponenter även om de i grunden inte har någon användning av datan. Med useContext undviker vi problemet då komponenten kan direkt lyssna på datan utan att involvera resterande komponenter.
+2. När är useContext bättre att använda?
+Det är bättre att använda useContext när vi har en global data som flera komponenter har användning för, exempelvis tema.
+3. Finns det situationer där useContext INTE är bra?
+Ja, om man använder useContext för mycket man ska inte överanvända den då även detta tar minne, vi vill heller inte rendera om i för många komponenter när det inte behövs.
+4. Vad händer om man försöker använda context utanför en Provider?
+Det kommer inte fungera då den inte kommer att hitta värdet, kan leda till att appen kraschar. 
